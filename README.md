@@ -31,7 +31,7 @@ The project consists of the following components:
 ### Running the Application
 1. Clone the repository:
 2. ```
-   git clone https://github.com/yourusername/OpenTelemetry_SideCar.git
+   git clone https://github.com/isdaniel/OpenTelemetry_SideCar.git
    cd OpenTelemetry_SideCar
    ```
 3. Start the services using Docker Compose:   ```
@@ -82,3 +82,6 @@ Note: When running locally, you'll need to update the OTLP endpoint in Program.c
    ```csharp
    metricsProviderBuilder.AddMeter("MyApp.Metrics");
    ```
+
+## Resources
+- [Instrument Any App Instantly Using OpenTelemetry_SideCar](https://isdaniel.github.io/opentelemetry-sidecar/) — walkthrough of the sidecar design, architecture, and how to run this example.
